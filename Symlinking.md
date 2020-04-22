@@ -59,6 +59,10 @@ Themes werden so ähnlich aufgebaut, wie `oxidkernel-modules`, allerdings werden
             - img/
             - js/
             - less/
+                - font-awesome/
+                    - ...
+                - includes/
+                    - __variables.less (gets autoincluded by all less files)
                 - _start.less (required if using less and webpack)
             - scss/
                 - _start.scss (required if using scss and webpack)
@@ -66,3 +70,10 @@ Themes werden so ähnlich aufgebaut, wie `oxidkernel-modules`, allerdings werden
 - composer.json
 ```
 
+Die Dateien unter `/src/Resources/oxid/`, werden nach `/source/Application/views/` verlinkt. Im Grunde kann der Entwickler alle seine Daten dort speichern. User die gerne Webpack verwenden, können die Daten unter `/public` speichern.
+
+Die Daten unter `/src/Resources/public/` werden nach `/source/out/assets/theme/packagename/` verlinkt. Hier können alle Dateien per Webpack automatisch geladen werden. 
+
+### Webpack
+
+Die Webpack-Konfiguration wird derzeit entwickelt und getestet. Ziel ist es, dass im Root von Oxid einfach `yarn watch`, oder `yarn build` verwendet werden kann, um die Themes zu entwickeln.
