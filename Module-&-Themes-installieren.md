@@ -1,4 +1,4 @@
-Damit Dateien nicht unnötig doppelt in Oxid gespeichert werden, können Entwickler ihr Modul so erstellen, dass alle Dateien unter `/source/modules/**` und `/Application/view/**` als Symlink angelegt werden. 
+Damit Dateien nicht unnötig doppelt in Oxid gespeichert werden, können Entwickler ihr Modul so konfigurieren, dass alle Dateien unter `/source/modules/**` und `/Application/view/**` als Symlink angelegt werden. 
 
 Es gibt zwei unterschiedliche Packet-Typen für Symlinks: `oxidkernel-module` und `oxidkernel-theme`.
 
