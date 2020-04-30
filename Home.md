@@ -11,3 +11,21 @@ Die Zielgruppe sind in erster Linie Entwickler. Sie entwickeln ein Modul und bin
 *Nach installation eines Modules läuft Oxid Kernel nicht mehr.* Denn dass neue Modul nutzt vermutlich auch die Klasse `ShopControl` und die Ladereihenfolge muss angepasst werden.
 
 **Hinweis:** Eine automatische Ladereihenfolge steht auf der Todo-Liste.
+
+### Beispiel
+
+Das Modul [sioweb/oxid-api](https://github.com/Sioweb/OxidApi) basiert auf diesem OxidKernel und fügt eine REST-API hinzu, mit der Daten aus Oxid abgegriffen werden können. OxidKernel wird automatisch installiert, wenn `composer req sioweb/oxid-api` ausgeführt wird.
+
+### Konfiguration
+
+Die Config wird weitgehends automatisch eingerichtet. Nach der Installation wird im Root des Shops das Verzeichnis `/kernel/` angelegt. Hier können dann die Symfony-Typischen Configs etc. verwendet werden.
+
+#### parameters.yml & Datenbank?!
+
+Die Datei parameters.yml wird automatisch unter `/kernel/config/parameters.yml` eingerichtet. Sämtliche Einstellungen aus `/source/config.inc.php` werden in lowercase dorthin übernommen und gespeichert.
+
+Datenbank-Parameter werden automatisch in Symfony-Konforme Namen umgewandelt.
+
+#### Eigene Configs?
+
+Unter `/kernel/config/` kann die Datei `config_prod.yml` angelegt werden. OxidKernel lädt diese dann nach. Später wird vermutlich auch eine `config_dev.yml` möglich sein. Bis auf weiteres, gibt es allerdings nur die 'prod'-Environment.
