@@ -10,6 +10,12 @@ Für den Kernel, wurde das [Node-Module Oxid-Webpack](https://www.npmjs.com/pack
 
 Damit die Installation funktioniert, müssen die Beispiel-Dateien des Oxid-Wenpack-Modules in den Root von Oxid kopiert werden. Die Dateien können hier heruntergeladen werden: https://github.com/Sioweb/OxidWebpack/tree/master/example
 
+### Webpack konfigurieren
+
+Die Datei [webpack.config.oxid.js](https://github.com/Sioweb/OxidWebpack/blob/master/example/), welche im Root von Oxid liegt, bildet die Schnittstelle zwischen der Konfiguration von Webpack und [Oxid-Webpack](https://www.npmjs.com/package/sioweb-oxid-webpack).
+
+Hier werden Themes registriert und Standardeinstellungen können hier überschrieben werden.
+
 ### Wichtig
 
 Der Kernel ist neu und kaum ein Modul oder Theme wird den Workflow nutzen, bitte vorher Prüfen, ob die Module sich ggf. Umschreiben lassen.
