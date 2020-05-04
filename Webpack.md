@@ -4,6 +4,12 @@ Die erzeugten Dateien können nun vom Benutzer eingelesen werden. Ziel ist es, d
 
 Für den Kernel, wurde das [Node-Module Oxid-Webpack](https://www.npmjs.com/package/sioweb-oxid-webpack) entwickelt, welches sich leicht anpassen lässt.
 
+### Ziel
+
+Es sollen keine Javascript-Bibliotheken wie jQuery im Head des Shops geladen werden müssen. Außerdem, soll Webpack alle Dateien automatisch analysieren, zusammenfügen und auf das nötigste reduzieren. 
+
+Damit werden dem User möglicherweise mehr Daten überspielt, als er tatsächlich bräuchte, allerdings werden diese durch verschiedene Werkzeuge von Webpack so optimiert, dass dies im Zusammenspiel keine Rolle spielen sollte.
+
 ### Installation
 
 **Hinweis:** Für dieses Modul wird [Yarn](https://yarnpkg.com/) benötigt. Für NPM sind weitere Konfigurationen nötig!
